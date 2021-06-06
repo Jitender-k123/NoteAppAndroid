@@ -1,7 +1,7 @@
 package com.example.notesapp
 
 import android.os.Bundle
-import com.google.android.material.snackbar.Snackbar
+import androidx.navigation.fragment.findNavController
 import androidx.appcompat.app.AppCompatActivity
 import androidx.navigation.findNavController
 import androidx.navigation.ui.AppBarConfiguration
@@ -36,11 +36,11 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
-        // Handle action bar item clicks here. The action bar will
-        // automatically handle clicks on the Home/Up button, so long
-        // as you specify a parent activity in AndroidManifest.xml.
         return when (item.itemId) {
-            R.id.action_settings -> true
+            R.id.action_settings -> {
+//                findNavController().navigate(R.id.action_FirstFragment_to_SecondFragment, bundle)
+                return true
+            }
             else -> super.onOptionsItemSelected(item)
         }
     }

@@ -7,18 +7,18 @@
 
     <fragment
         android:id="@+id/FirstFragment"
-        android:name="com.example.notesapp.FirstFragment"
+        android:name="com.example.notesapp.NotesFragment"
         android:label="@string/first_fragment_title"
-        tools:layout="@layout/fragment_first">
+        tools:layout="@layout/fragment_notes">
         <action
             android:id="@+id/action_FirstFragment_to_SecondFragment"
             app:destination="@id/SecondFragment" />
     </fragment>
     <fragment
         android:id="@+id/SecondFragment"
-        android:name="com.example.notesapp.SecondFragment"
+        android:name="com.example.notesapp.NoteDetailFragment"
         android:label="@string/second_fragment_title"
-        tools:layout="@layout/fragment_second">
+        tools:layout="@layout/fragment_description">
 
         <action
             android:id="@+id/action_SecondFragment_to_FirstFragment"

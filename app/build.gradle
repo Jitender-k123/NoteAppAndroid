@@ -1,12 +1,15 @@
 plugins {
     id 'com.android.application'
     id 'kotlin-android'
+    id 'org.jetbrains.kotlin.android.extensions'
 }
 
 android {
     compileSdkVersion 30
     buildToolsVersion "30.0.3"
-
+    androidExtensions {
+        experimental = true
+    }
     defaultConfig {
         applicationId "com.example.notesapp"
         minSdkVersion 28

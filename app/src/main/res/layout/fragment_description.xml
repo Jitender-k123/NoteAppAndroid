@@ -5,7 +5,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:layout_marginHorizontal="20dp"
-    tools:context=".SecondFragment">
+    tools:context=".NoteDetailFragment">
 
     <EditText
         android:id="@+id/editTextViewTitle"
@@ -25,7 +25,7 @@
         android:layout_below="@+id/editTextViewTitle" />
 
     <Button
-        android:id="@+id/button_second"
+        android:id="@+id/button_save"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/save"
