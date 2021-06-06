@@ -40,8 +40,12 @@ class NotesFragment : Fragment() {
         }
 
         binding.add.setOnClickListener {
-            val note = NoteModel(title = binding.editText.text.toString())
-            note.description = "description"
+            var title = binding.editText.text.toString()
+            if (title.count() == 0) {
+                title = "New Note"
+            }
+            val note = NoteModel(title = title)
+            note.description = ""
             itemlist.add(note)
             binding.listView.adapter =  adapter
             if (adapter != null) {
